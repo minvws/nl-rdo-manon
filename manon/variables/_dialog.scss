@@ -1,0 +1,24 @@
+// Dialog
+$dialog-width: calc(100% - 2rem) !default;
+$dialog-max-width: 32rem !default;
+$dialog-max-height: null !default;
+$dialog-gap: null !default;
+$dialog-padding-top: null !default;
+$dialog-padding-right: null !default;
+$dialog-padding-bottom: null !default;
+$dialog-padding-left: null !default;
+$dialog-background-color: null !default;
+$dialog-text-color: null !default;
+$dialog-border-width: null !default;
+$dialog-border-style: null !default;
+$dialog-border-color: null !default;
+$dialog-border-radius: null !default;
+$dialog-box-shadow: null !default;
+
+// Backdrop
+$dialog-backdrop-background-color: rgb(0 0 0 / 50%) !default;
+
+// Header
+$dialog-header-gap: null !default;
+$dialog-header-align-items: flex-start !default;
+$dialog-header-justify-content: space-between !default;

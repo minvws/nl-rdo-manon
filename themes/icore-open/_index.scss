@@ -280,6 +280,21 @@
   $description-list-item-title-padding: 0.5rem 0,
   $description-list-item-data-padding: 0.5rem 0,
 
+  // dialog
+  $dialog-gap: spacing.$spacing-100,
+  $dialog-padding-top: spacing.$spacing-125,
+  $dialog-padding-right: spacing.$spacing-125,
+  $dialog-padding-bottom: spacing.$spacing-125,
+  $dialog-padding-left: spacing.$spacing-125,
+  $dialog-background-color: color-scheme.$oc-white,
+  $dialog-text-color: semantic.$color-text-default,
+  $dialog-border-width: 1px,
+  $dialog-border-style: solid,
+  $dialog-border-color: semantic.$color-border-subtle,
+  $dialog-border-radius: border-radii.$border-radius-s,
+  $dialog-box-shadow: 0 4px 16px rgb(0 0 0 / 20%),
+  $dialog-header-gap: spacing.$spacing-100,
+
   // emphasized
   $emphasized-font-size: body-text.$body-text-l,
   $emphasized-font-weight: font-weight.$font-weight-medium,
