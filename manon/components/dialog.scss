@@ -1,0 +1,48 @@
+@use "../variables" as theme;
+
+dialog {
+  box-sizing: border-box;
+  width: theme.$dialog-width;
+  max-width: theme.$dialog-max-width;
+  max-height: theme.$dialog-max-height;
+  padding-top: theme.$dialog-padding-top;
+  padding-right: theme.$dialog-padding-right;
+  padding-bottom: theme.$dialog-padding-bottom;
+  padding-left: theme.$dialog-padding-left;
+  background-color: theme.$dialog-background-color;
+  color: theme.$dialog-text-color;
+  border-width: theme.$dialog-border-width;
+  border-style: theme.$dialog-border-style;
+  border-color: theme.$dialog-border-color;
+  border-radius: theme.$dialog-border-radius;
+  -webkit-box-shadow: theme.$dialog-box-shadow;
+  box-shadow: theme.$dialog-box-shadow;
+
+  &[open] {
+    display: flex;
+    flex-direction: column;
+    gap: theme.$dialog-gap;
+  }
+
+  &::backdrop {
+    background-color: theme.$dialog-backdrop-background-color;
+  }
+
+  > header {
+    display: flex;
+    align-items: theme.$dialog-header-align-items;
+    justify-content: theme.$dialog-header-justify-content;
+    gap: theme.$dialog-header-gap;
+
+    > :first-child {
+      margin: 0;
+    }
+
+    /* Keep the close button at least 24 by 24 pixels (WCAG 2.5.8) */
+    > button {
+      flex-shrink: 0;
+      min-width: 1.5rem;
+      min-height: 1.5rem;
+    }
+  }
+}

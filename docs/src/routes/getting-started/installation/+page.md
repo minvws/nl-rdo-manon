@@ -155,6 +155,10 @@ toegevoegd.
 Indien Javascript is uitgeschakeld, dan blijven componenten in hun uitgeklapte
 uitgangstoestand staan. Alle content is dan gewoon beschikbaar en er is geen knop die niets doet.
 
+De [dialog](/library/components/dialog#no-javascript) is een uitzondering: in
+een browser zonder ondersteuning voor invoker commands opent de knop de dialog
+alleen met JavaScript.
+
 ### Manon gebruiken met een bundler
 
 Als je een JavaScript-bundler zoals Vite, Webpack of Rollup gebruikt, kun je de

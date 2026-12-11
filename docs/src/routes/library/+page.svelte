@@ -67,6 +67,7 @@
               <li><a href="{base}/library/components/collapsible">Collapsible</a></li>
               <li><a href="{base}/library/components/collapsible-menu">Collapsible menu</a></li>
               <li><a href="{base}/library/components/description-list">Description list</a></li>
+              <li><a href="{base}/library/components/dialog">Dialog</a></li>
               <li><a href="{base}/library/components/filter">Filter</a></li>
               <li><a href="{base}/library/components/forms">Forms</a></li>
             </ul>
