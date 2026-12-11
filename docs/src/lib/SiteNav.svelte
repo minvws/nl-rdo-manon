@@ -1,8 +1,8 @@
 <script lang="ts">
-  import { base } from "$app/paths";
+  import { resolve } from "$app/paths";
   import { onMount } from "svelte";
-  import SiteNavLinks from "$lib/SiteNavLinks.svelte";
-  import { initCollapsible } from "$lib/manon";
+  import SiteNavLinks from "#lib/SiteNavLinks.svelte";
+  import { initCollapsible } from "#lib/manon.js";
   onMount(initCollapsible);
 </script>
 

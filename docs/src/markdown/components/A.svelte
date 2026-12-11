@@ -1,9 +1,9 @@
 <script lang="ts">
-  import { base } from "$app/paths";
+  import { resolvePath } from "#lib/paths.js";
   import type { HTMLAnchorAttributes } from "svelte/elements";
 
   let { href, children, ...rest }: HTMLAnchorAttributes = $props();
-  let rebasedHref = $derived(href && href.startsWith("/") ? `${base}${href}` : href);
+  let rebasedHref = $derived(href && href.startsWith("/") ? resolvePath(href) : href);
 </script>
 
 <a href={rebasedHref} {...rest}>

@@ -1,6 +1,6 @@
 <script lang="ts">
-  import { base } from "$app/paths";
-  const baseUrl = `${base}/examples/pages/basic`;
+  import { resolve } from "$app/paths";
+  const baseUrl = resolve("/examples/pages/basic");
 </script>
 
 <header>

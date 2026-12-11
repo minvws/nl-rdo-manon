@@ -1,8 +1,3 @@
-<script>
-  import { base } from "$app/paths";
-  const baseUrl = `${base}/examples/footer`;
-</script>
-
 <footer>
   <nav aria-labelledby="footer-nav-1-heading">
     <h3 id="footer-nav-1-heading">Lorem ipsum</h3>

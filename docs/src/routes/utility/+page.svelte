@@ -3,8 +3,8 @@
 </script>
 
 <script lang="ts">
-  import { base } from "$app/paths";
-  import NavLink from "$lib/NavLink.svelte";
+  import { resolve } from "$app/paths";
+  import NavLink from "#lib/NavLink.svelte";
 </script>
 
 <svelte:head>
@@ -28,13 +28,13 @@
           <h2>Zichtbaarheid</h2>
           <ul>
             <li>
-              <a href="{base}/utility/focus-only">focus-only</a>
+              <a href={resolve("/utility/focus-only")}>focus-only</a>
             </li>
             <li>
-              <a href="{base}/utility/hidden">hidden</a>
+              <a href={resolve("/utility/hidden")}>hidden</a>
             </li>
             <li>
-              <a href="{base}/utility/visually-hidden">visually-hidden</a>
+              <a href={resolve("/utility/visually-hidden")}>visually-hidden</a>
             </li>
           </ul>
         </nav>
@@ -42,10 +42,10 @@
         <nav>
           <h2>Layout</h2>
           <ul>
-            <li><a href="{base}/utility/one-third-two-thirds">one-third-two-thirds</a></li>
-            <li><a href="{base}/utility/two-thirds-one-third">two-thirds-one-third</a></li>
-            <li><a href="{base}/utility/columns">columns</a></li>
-            <li><a href="{base}/utility/container">container</a></li>
+            <li><a href={resolve("/utility/one-third-two-thirds")}>one-third-two-thirds</a></li>
+            <li><a href={resolve("/utility/two-thirds-one-third")}>two-thirds-one-third</a></li>
+            <li><a href={resolve("/utility/columns")}>columns</a></li>
+            <li><a href={resolve("/utility/container")}>container</a></li>
           </ul>
         </nav>
 
@@ -53,10 +53,10 @@
           <h2>Uitlijning</h2>
           <ul>
             <li>
-              <a href="{base}/utility/horizontal">horizontal</a>
+              <a href={resolve("/utility/horizontal")}>horizontal</a>
             </li>
             <li>
-              <a href="{base}/utility/centered">centered</a>
+              <a href={resolve("/utility/centered")}>centered</a>
             </li>
           </ul>
         </nav>
@@ -65,10 +65,10 @@
           <h2>Gedrag</h2>
           <ul>
             <li>
-              <a href="{base}/utility/nowrap">nowrap</a>
+              <a href={resolve("/utility/nowrap")}>nowrap</a>
             </li>
             <li>
-              <a href="{base}/utility/horizontal-scroll">horizontal-scroll</a>
+              <a href={resolve("/utility/horizontal-scroll")}>horizontal-scroll</a>
             </li>
           </ul>
         </nav>
@@ -77,10 +77,10 @@
           <h2>Overig</h2>
           <ul>
             <li>
-              <a href="{base}/utility/background-color-offset">background-color-offset</a>
+              <a href={resolve("/utility/background-color-offset")}>background-color-offset</a>
             </li>
             <li>
-              <a href="{base}/utility/overlay">overlay</a>
+              <a href={resolve("/utility/overlay")}>overlay</a>
             </li>
           </ul>
         </nav>

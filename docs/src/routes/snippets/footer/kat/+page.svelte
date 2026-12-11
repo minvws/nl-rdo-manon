@@ -1,8 +1,3 @@
-<script>
-  import { base } from "$app/paths";
-  const baseUrl = `${base}/examples/footer`;
-</script>
-
 <footer>
   <div class="content-wrapper">
     <span class="slogan">Manon - KAT thema</span>

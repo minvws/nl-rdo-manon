@@ -1,6 +1,6 @@
 <script lang="ts">
-  import { base } from "$app/paths";
-  import SiteNavLinks from "$lib/SiteNavLinks.svelte";
+  import { resolve } from "$app/paths";
+  import SiteNavLinks from "#lib/SiteNavLinks.svelte";
 </script>
 
 <footer class="icore-open">

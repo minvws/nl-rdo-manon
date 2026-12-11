@@ -1,4 +1,4 @@
-import { base } from "$app/paths";
+import { resolvePath } from "./paths.js";
 
 export type MarkdownNav = Array<MarkdownNavItem>;
 export type MarkdownNavItem = Record<string, string | MarkdownNav>;
@@ -13,7 +13,7 @@ export function parseNav(list?: MarkdownNav): ParsedNav | undefined {
     let link, children;
     for (let [key, value] of Object.entries(item)) {
       if (typeof value === "string") {
-        const href = value.charAt(0) === "#" ? value : `${base}${value}`;
+        const href = value.charAt(0) === "#" ? value : resolvePath(value);
         link = { name: key, href };
       } else if (Array.isArray(value)) {
         children = parseNav(value);
