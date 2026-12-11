@@ -1,7 +1,7 @@
 <script lang="ts">
   import "$scss/main.scss";
   import { onMount } from "svelte";
-  import { initManon } from "$lib/manon";
+  import { initManon } from "#lib/manon.js";
 
   let { children } = $props();
   onMount(initManon);

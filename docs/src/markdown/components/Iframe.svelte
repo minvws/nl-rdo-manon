@@ -21,12 +21,12 @@
   <Iframe src="/path/to/local/page.html" title="An embedded page" />
 -->
 <script lang="ts">
-  import { base } from "$app/paths";
+  import { resolvePath } from "#lib/paths.js";
   import { onMount } from "svelte";
   import type { HTMLIframeAttributes } from "svelte/elements";
 
   let { src, children, ...rest }: HTMLIframeAttributes = $props();
-  let rebasedSrc = $derived(src && src.startsWith("/") ? `${base}${src}` : src);
+  let rebasedSrc = $derived(src && src.startsWith("/") ? resolvePath(src) : src);
 
   let iframeElement: HTMLIFrameElement;
 

@@ -1,7 +1,7 @@
 <script lang="ts">
   import type { Snippet } from "svelte";
   import type { HTMLAnchorAttributes } from "svelte/elements";
-  import { page } from "$app/stores";
+  import { page } from "$app/state";
 
   interface Props {
     children: Snippet;
@@ -9,7 +9,7 @@
   }
 
   let { href = "", children, ...rest }: Props & HTMLAnchorAttributes = $props();
-  let ariaCurrent = $derived($page.url.pathname === href ? ("page" as const) : undefined);
+  let ariaCurrent = $derived(page.url.pathname === href ? ("page" as const) : undefined);
 </script>
 
 <a {href} aria-current={ariaCurrent} {...rest}>

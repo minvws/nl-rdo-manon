@@ -2,6 +2,9 @@
   "private": true,
   "license": "EUPL-1.2",
   "type": "module",
+  "imports": {
+    "#lib/*": "./src/lib/*"
+  },
   "scripts": {
     "format": "prettier --write .",
     "dev": "vite dev",
@@ -17,14 +20,14 @@
   },
   "devDependencies": {
     "@sveltejs/adapter-static": "^4.0.1",
-    "@sveltejs/kit": "^2.70.3",
-    "@sveltejs/vite-plugin-svelte": "^7.3.1",
+    "@sveltejs/kit": "^3.5.2",
+    "@sveltejs/vite-plugin-svelte": "^7.3.3",
     "mdsvex": "^0.12.8",
     "prettier": "^3.9.10",
     "prettier-plugin-svelte": "^4.1.1",
     "sass": "^1.107.1",
-    "svelte": "^5.57.3",
-    "svelte-check": "^4.7.8",
+    "svelte": "^5.60.2",
+    "svelte-check": "^4.7.9",
     "svelte-preprocess-import-assets": "^1.1.1",
     "typescript": "^6.0.3",
     "unist-util-visit": "^5.2.0",

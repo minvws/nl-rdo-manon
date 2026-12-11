@@ -1,6 +1,6 @@
 <script lang="ts">
   import type { HTMLAttributes } from "svelte/elements";
-  import SiteNav from "$lib/SiteNav.svelte";
+  import SiteNav from "#lib/SiteNav.svelte";
   let props: HTMLAttributes<HTMLElement> = $props();
 </script>
 

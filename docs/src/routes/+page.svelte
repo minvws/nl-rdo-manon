@@ -3,9 +3,9 @@
 </script>
 
 <script lang="ts">
-  import { base } from "$app/paths";
-  import DefaultHeader from "$lib/DefaultHeader.svelte";
-  import DefaultFooter from "$lib/DefaultFooter.svelte";
+  import { resolve } from "$app/paths";
+  import DefaultHeader from "#lib/DefaultHeader.svelte";
+  import DefaultFooter from "#lib/DefaultFooter.svelte";
 </script>
 
 <svelte:head>
@@ -83,7 +83,7 @@
           <h3>Gebruik alleen wat je nodig hebt</h3>
           <p>
             Benut enkel de CSS die nodig is binnen jouw project. Dit kan een enkel component zijn of
-            een hele set. In de <a href="{base}/library">componentenbibliotheek</a> vind je het volledige
+            een hele set. In de <a href={resolve("/library")}>componentenbibliotheek</a> vind je het volledige
             overzicht.
           </p>
         </div>
@@ -91,17 +91,18 @@
         <div>
           <h3>Handige helpers</h3>
           <p>
-            Voor bekende uitzonderingen bevat Manon <a href="{base}/utility">"utility-classes"</a>.
-            Deze classes kunnen gebruikt worden om een visuele uitzondering snel en efficient toe te
-            passen binnen het project waar nodig.
+            Voor bekende uitzonderingen bevat Manon <a href={resolve("/utility")}
+              >"utility-classes"</a
+            >. Deze classes kunnen gebruikt worden om een visuele uitzondering snel en efficient toe
+            te passen binnen het project waar nodig.
           </p>
         </div>
 
         <div>
           <h3>Voorbeelden</h3>
           <p>
-            Bekijk <a href="{base}/examples">de voorbeeldpagina's</a> om te zien hoe je Manon kunt toepassen
-            in een volledige pagina.
+            Bekijk <a href={resolve("/examples")}>de voorbeeldpagina's</a> om te zien hoe je Manon kunt
+            toepassen in een volledige pagina.
           </p>
         </div>
       </div>
@@ -119,7 +120,7 @@
         <div>
           <h3>Snelstart</h3>
           <p>
-            Bekijk de <a href="{base}/getting-started/quickstart">snelle start</a> voor een overzicht
+            Bekijk de <a href={resolve("/getting-started/quickstart")}>snelle start</a> voor een overzicht
             van de belangrijkste stappen om Manon te integreren in je project.
           </p>
 
@@ -133,7 +134,7 @@
           <h3>Tutorial</h3>
           <p>
             Voor een stapsgewijze handleiding over het gebruik van Manon, bekijk de
-            <a href="{base}/getting-started/tutorial">tutorial</a>. Deze tutorial behandelt de
+            <a href={resolve("/getting-started/tutorial")}>tutorial</a>. Deze tutorial behandelt de
             basisprincipes en biedt voorbeelden van hoe je Manon kunt integreren in je project.
           </p>
         </div>
@@ -141,7 +142,7 @@
         <div>
           <h3>Installatie</h3>
           <p>
-            Bekijk de <a href="{base}/getting-started/installation">installatiehandleiding</a>
+            Bekijk de <a href={resolve("/getting-started/installation")}>installatiehandleiding</a>
             voor een gedetailleerde uitleg over de installatie, configuratie en integratie van Manon in
             je project. Deze gids behandelt alle benodigde stappen om Manon correct te installeren en
             te configureren. Dit omvat eveneens informatie over het integreren van eventuele JavaScript-bestanden

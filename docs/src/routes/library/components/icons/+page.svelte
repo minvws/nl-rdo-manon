@@ -3,9 +3,9 @@
 </script>
 
 <script lang="ts">
-  import { base } from "$app/paths";
-  import Code from "$lib/Code.svelte";
-  import SideMenu from "$lib/SideMenu.svelte";
+  import { resolve } from "$app/paths";
+  import Code from "#lib/Code.svelte";
+  import SideMenu from "#lib/SideMenu.svelte";
 
   const icons = [
     "home",
@@ -99,11 +99,11 @@
 
         <h3>Icoon binnen link<code>a</code></h3>
         <h4>Visueel voorbeeld</h4>
-        <a href="{base}/"><span class="icon icon-user" aria-hidden="true"></span>Inloggen</a>
+        <a href={resolve("/")}><span class="icon icon-user" aria-hidden="true"></span>Inloggen</a>
         <h4>HTML-voorbeeld</h4>
         <Code
           language="html"
-          code={`<a href="{base}/"><span class="icon icon-user" aria-hidden="true"></span>Inloggen</a>`}
+          code={`<a href={resolve("/")}><span class="icon icon-user" aria-hidden="true"></span>Inloggen</a>`}
         />
 
         <h3><code>button</code></h3>
@@ -213,7 +213,7 @@
         <h3><code>svg</code> binnen een link</h3>
         <h4>Visueel voorbeeld</h4>
 
-        <a href="{base}/library/components/icons">
+        <a href={resolve("/library/components/icons")}>
           <svg
             xmlns="http://www.w3.org/2000/svg"
             width="16"
@@ -237,7 +237,7 @@
         <Code
           language="html"
           code={`
-<a href="{base}/library/components/icons">
+<a href={resolve("/library/components/icons")}>
   <svg
     xmlns="http://www.w3.org/2000/svg"
     width="16"
@@ -385,7 +385,7 @@
         </p>
         <ul>
           <li>
-            Gebruik een losse <a href="{base}/library/components/image/image-icon"
+            Gebruik een losse <a href={resolve("/library/components/image/image-icon")}
               >icoon-afbeelding</a
             >.
           </li>
