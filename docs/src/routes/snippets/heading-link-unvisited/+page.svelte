@@ -1,5 +1,5 @@
 <script>
-  import { currentPage } from "$lib/currentPage.svelte";
+  import { currentPage } from "#lib/currentPage.svelte.js";
   const current = currentPage();
 </script>
 

@@ -1,15 +1,15 @@
 <script module lang="ts">
-  export { default as Code } from "$lib/Code.svelte";
+  export { default as Code } from "#lib/Code.svelte";
   export { default as a } from "../components/A.svelte";
   export { default as iframe } from "../components/Iframe.svelte";
-  export { default as Snippet } from "$lib/Snippet.svelte";
+  export { default as Snippet } from "#lib/Snippet.svelte";
 </script>
 
 <script lang="ts">
   import { onMount, type Snippet } from "svelte";
-  import { parseNav, type MarkdownNav, type ParsedNav } from "$lib/markdown-nav";
-  import { initCollapsible } from "$lib/manon";
-  import SideMenu from "$lib/SideMenu.svelte";
+  import { parseNav, type MarkdownNav, type ParsedNav } from "#lib/markdown-nav.js";
+  import { initCollapsible } from "#lib/manon.js";
+  import SideMenu from "#lib/SideMenu.svelte";
 
   interface Props {
     title?: string;

@@ -1,8 +1,3 @@
-<script>
-  import { base } from "$app/paths";
-  const baseUrl = `${base}/examples/footer`;
-</script>
-
 <footer class="icore-open">
   <span class="slogan">Manon - iCore Open thema</span>
   <nav aria-label="main navigation">

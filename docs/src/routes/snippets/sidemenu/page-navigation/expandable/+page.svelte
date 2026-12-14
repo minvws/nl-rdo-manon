@@ -1,8 +1,8 @@
 <script lang="ts">
   import { onMount } from "svelte";
   import { page } from "$app/state";
-  import { sidemenuAction } from "$lib/sidemenuAction";
-  import { initSidemenus } from "$lib/manon";
+  import { sidemenuAction } from "#lib/sidemenuAction.js";
+  import { initSidemenus } from "#lib/manon.js";
   onMount(initSidemenus);
 </script>
 

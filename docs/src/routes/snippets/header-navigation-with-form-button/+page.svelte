@@ -1,7 +1,7 @@
 <script>
   import { page } from "$app/state";
   import { onMount } from "svelte";
-  import { initCollapsible } from "$lib/manon";
+  import { initCollapsible } from "#lib/manon.js";
   onMount(initCollapsible);
 </script>
 

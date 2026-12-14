@@ -1,7 +1,7 @@
 <script lang="ts">
   import { page } from "$app/state";
   import { onMount } from "svelte";
-  import { initSidemenus } from "$lib/manon";
+  import { initSidemenus } from "#lib/manon.js";
   onMount(initSidemenus);
 </script>
 

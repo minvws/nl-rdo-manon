@@ -3,7 +3,7 @@
 </script>
 
 <script lang="ts">
-  import { base } from "$app/paths";
+  import { resolve } from "$app/paths";
 </script>
 
 <svelte:head>
@@ -27,9 +27,9 @@
           <h2 id="example-pages-title">Voorbeeldpagina's</h2>
           <p class="de-emphasized" aria-hidden="true">Voorbeelden openen een nieuw venster.</p>
           <ul>
-            <li><a href="{base}/examples/pages/basic" target=”_blank”>Basic <span class="visually-hidden">Opent in een nieuw venster</span></a></li>
-            <li><a href="{base}/examples/pages/landing" target=”_blank”>Landing Page <span class="visually-hidden">Opent in een nieuw venster</span></a></li>
-            <li><a href="{base}/examples/pages/login" target=”_blank”>Login <span class="visually-hidden">Opent in een nieuw venster</span></a></li>
+            <li><a href={resolve("/examples/pages/basic")} target=”_blank”>Basic <span class="visually-hidden">Opent in een nieuw venster</span></a></li>
+            <li><a href={resolve("/examples/pages/landing")} target=”_blank”>Landing Page <span class="visually-hidden">Opent in een nieuw venster</span></a></li>
+            <li><a href={resolve("/examples/pages/login")} target=”_blank”>Login <span class="visually-hidden">Opent in een nieuw venster</span></a></li>
           </ul>
         </nav>
       </div>
