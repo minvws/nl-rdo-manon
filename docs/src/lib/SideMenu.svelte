@@ -1,7 +1,7 @@
 <script lang="ts">
   import type { HTMLAttributes } from "svelte/elements";
   import { onMount } from "svelte";
-  import { initSidemenus } from "$lib/manon";
+  import { initSidemenus } from "#lib/manon.js";
 
   let props: HTMLAttributes<HTMLElement> = $props();
   onMount(initSidemenus);
