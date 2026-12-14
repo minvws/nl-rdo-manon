@@ -19,6 +19,21 @@ Changes for releases up to and including v18.6.2 are documented in the
 
 ### Changed
 
+- **Breaking:** accordion items are native `<details>` elements with a
+  `<summary>`. The browser opens and closes them, so the accordion no longer
+  needs JavaScript and works the same without it. The `$accordion-button-*`
+  variables now style the `<summary>`
+  ([#1101](https://github.com/minvws/nl-rdo-manon/issues/1101)). To migrate:
+  - Wrap each item in a `<details>` element. In a `div.accordion` or
+    `section.accordion` the `<details>` replaces the item `<div>`; in a
+    `ul.accordion` it goes inside the `<li>`.
+  - Put the item heading inside a `<summary>`:
+    `<summary><h3>Title</h3></summary>`. Remove the heading `id` and the
+    `aria-labelledby` on the content `<div>`.
+  - Items are closed by default. Replace `data-expanded="true"` on the heading
+    with the `open` attribute on the `<details>`. The first item no longer opens
+    on its own: add `open` to it to keep that behaviour.
+  - Remove the `@minvws/manon/js/accordion.js` import.
 - **Breaking:** the `rijkshuisstijl-2008` theme variants
   (`@minvws/manon-themes/rijkshuisstijl-2008/variants/*`) no longer include all
   components. Like the other themes, a variant now only configures Manon when
@@ -26,6 +41,11 @@ Changes for releases up to and including v18.6.2 are documented in the
   components you need) after the variant. The prebuilt CSS in `dist/` is
   unchanged and still contains all components
   ([#1592](https://github.com/minvws/nl-rdo-manon/pull/1592)).
+
+### Removed
+
+- **Breaking:** `accordion.js` and the `js-accordion-loaded` class on `<body>`
+  ([#1101](https://github.com/minvws/nl-rdo-manon/issues/1101)).
 
 ### Fixed
 
