@@ -3,9 +3,9 @@
 </script>
 
 <script lang="ts">
-  import { base } from "$app/paths";
-  import Code from "$lib/Code.svelte";
-  import SideMenu from "$lib/SideMenu.svelte";
+  import { resolve } from "$app/paths";
+  import Code from "#lib/Code.svelte";
+  import SideMenu from "#lib/SideMenu.svelte";
 </script>
 
 <svelte:head>
@@ -81,7 +81,7 @@
         <h3>Op een tegel</h3>
         <p>
           Dit voorbeeld maakt gebruik van
-          <a href="{base}/library/components/tile">Tegelweergave</a>.
+          <a href={resolve("/library/components/tile")}>Tegelweergave</a>.
         </p>
         <div role="group" class="tile image-cover">
           <img src="$img/strand.jpg" alt="Foto van een strand" />
@@ -107,7 +107,7 @@
         <h3>Op een groep met tegels</h3>
         <p>
           Dit voorbeeld maakt gebruik van
-          <a href="{base}/library/components/tile">Tegelweergave</a>.
+          <a href={resolve("/library/components/tile")}>Tegelweergave</a>.
         </p>
         <div class="tiles image-covers column-3">
           <div role="group">

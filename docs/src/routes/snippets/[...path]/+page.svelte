@@ -1,8 +1,7 @@
 <script lang="ts">
-  import Snippet from "$lib/Snippet.svelte";
-  import { base } from "$app/paths";
-  import { page } from "$app/stores";
-  $: path = $page.params.path as string | undefined;
+  import Snippet from "#lib/Snippet.svelte";
+  import { page } from "$app/state";
+  let path = $derived(page.params.path);
 </script>
 
 {#if path}
