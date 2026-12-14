@@ -4,13 +4,16 @@ breadcrumb: Accordeon
 nav:
   - Introductie: "#introduction"
   - Snelstart: "#quickstart"
+  - Toegankelijkheid: "#accessibility"
   - Voorbeelden: "#examples"
 ---
 
 <h2 id="introduction">Introductie</h2>
 
 Een accordeon biedt een verticale keuzelijst die je per onderdeel kunt
-openklappen om meer informatie te tonen.
+openklappen om meer informatie te tonen. Elk onderdeel is een native
+`<details>`-element met een `<summary>`. De browser regelt het open- en
+dichtklappen, ook zonder JavaScript.
 
 <h2 id="quickstart">Snelstart</h2>
 
@@ -20,37 +23,42 @@ SCSS importeren:
 @use "@minvws/manon/components/accordion";
 ```
 
-JavaScript initialiseren:
-
-```javascript
-import "@minvws/manon/js/accordion.js";
-```
+Er is geen JavaScript nodig.
 
 ### Benodigde stappen
 
-1.  Plaats een korte zichtbare tekst binnen een kop (`h2` t/m `h6`, passend
-    binnen de kopstructuur van de pagina). Bijvoorbeeld een omschrijvende
-    titel of een vraag. Deze tekst is zichtbaar als de accordeon gesloten is.
-    Zorg ervoor dat de gebruiker op basis van deze tekst kan bepalen of de
-    onderliggende informatie waardevol is.
-2.  Geef de kop een unieke `id` en verwijs vanaf de `div` via een
-    `aria-labelledby` naar de `id` van de kop ten behoeve van
-    toegankelijkheid.
-3.  Groepeer de uitklapbare content binnen een `div` direct na de kop.
-
-Het script maakt binnen de kop automatisch een `button` aan en regelt
-`aria-controls` en `aria-expanded`. Zonder JavaScript blijft de kop een gewone
-kop en is alle content zichtbaar.
+1.  Maak per onderdeel een `details`-element, direct binnen het element met
+    de class `accordion`. Bij een `ul.accordion` staat elk `details`-element in
+    een eigen `li`.
+2.  Plaats als eerste kind een `summary` met daarin een kop (`h2` t/m `h6`,
+    passend binnen de kopstructuur van de pagina). Bijvoorbeeld een
+    omschrijvende titel of een vraag. Deze tekst is zichtbaar als het onderdeel
+    gesloten is. Zorg ervoor dat de gebruiker op basis van deze tekst kan
+    bepalen of de onderliggende informatie waardevol is.
+3.  Groepeer de uitklapbare content binnen een `div` direct na de `summary`.
 
 <div class="explanation">
 <span class="notification-type">
     <span class="icon icon-informative" aria-hidden="true"></span>
     Aandachtspunten
   </span>
-  <p>Standaard is het eerste onderdeel opengeklapt. Dit kan aangepast worden middels het <code>data-expanded</code>-attribuut van de kop.</p>
-  <p>Voeg <code>data-expanded="false"</code> toe aan de kop van het eerste onderdeel om te voorkomen dat het standaard opengeklapt is.</p>
-  <p>Voeg <code>data-expanded="true"</code> toe aan de kop van een ander onderdeel om te zorgen dat dat onderdeel standaard opengeklapt is. Let op: dit zorgt ervoor dat het eerste onderdeel niet meer standaard opengeklapt is. Om te zorgen dat het eerste onderdeel óók standaard opengeklapt is, kan je ook daar <code>data-expanded="true"</code> toevoegen.</p>
-  <p>Zet verder geen <code>button</code>, <code>aria-expanded</code> of <code>aria-controls</code> in je HTML: <code>accordion.js</code> voegt die bij het initialiseren zelf toe. Werkt de JavaScript niet, dan blijven de koppen gewone koppen, staan alle onderdelen opengeklapt en blijft alle content beschikbaar. Zie <a href="/getting-started/installation#no-javascript">werken zonder JavaScript</a>.</p></div>
+  <p>Alle onderdelen zijn standaard gesloten. Voeg het <code>open</code>-attribuut toe aan een <code>details</code>-element om dat onderdeel opengeklapt te tonen.</p>
+  <p>Geef de <code>details</code>-elementen van één accordeon hetzelfde <code>name</code>-attribuut als er maar één onderdeel tegelijk open mag staan. Opent de gebruiker een onderdeel, dan sluit de browser het onderdeel dat open stond.</p>
+  <p>Zet geen <code>button</code>, <code>aria-expanded</code> of <code>aria-controls</code> in je HTML. De <code>summary</code> is zelf de knop en de browser geeft de open- of gesloten toestand door aan hulpsoftware.</p>
+</div>
+
+<h2 id="accessibility">Toegankelijkheid</h2>
+
+- De `summary` is met het toetsenbord te bedienen: <kbd>Tab</kbd> geeft focus,
+  <kbd>Enter</kbd> en <kbd>Spatie</kbd> klappen het onderdeel open of dicht.
+- Hulpsoftware leest de `summary` voor als knop, met de toestand open of
+  gesloten.
+- De kop in de `summary` houdt het onderdeel in de kopstructuur van de pagina,
+  zodat gebruikers van een schermlezer via de koppen door de pagina kunnen
+  navigeren. Let op: VoiceOver in Safari kondigt de kop binnen een `summary`
+  niet altijd als kop aan. De tekst en de knop blijven wel beschikbaar.
+- Zoeken in de pagina (<kbd>Ctrl</kbd>+<kbd>F</kbd>) vindt ook tekst in een
+  gesloten onderdeel. De browser klapt dat onderdeel dan open.
 
 <h2 id="examples">Voorbeelden</h2>
 
@@ -72,35 +80,20 @@ kop en is alle content zichtbaar.
 
 <Components.Snippet path="accordion/section.html" as="code" language="html" />
 
-### Resultaat na initialisatie
+### Voorbeeld: één onderdeel tegelijk open
 
-Deze markup schrijf je niet zelf. Ter illustratie: zo ziet het eerste onderdeel
-van het `ul`-voorbeeld eruit nádat `accordion.js` het component heeft
-geïnitialiseerd.
+Met hetzelfde `name`-attribuut op elk `details`-element staat er maar één
+onderdeel tegelijk open.
 
 ```html
-<ul class="accordion">
-  <li>
-    <h3 id="example-1-accordion-item-1">
-      <button type="button" aria-controls="DIV-3b9aca01" aria-expanded="true">
-        Voorbeeld-onderwerp 1
-      </button>
-    </h3>
-    <div id="DIV-3b9aca01" aria-labelledby="example-1-accordion-item-1">…</div>
-  </li>
-</ul>
+<div class="accordion">
+  <details name="veelgestelde-vragen" open>
+    <summary><h3>Vraag 1</h3></summary>
+    <div><p>Antwoord 1</p></div>
+  </details>
+  <details name="veelgestelde-vragen">
+    <summary><h3>Vraag 2</h3></summary>
+    <div><p>Antwoord 2</p></div>
+  </details>
+</div>
 ```
-
-Het script maakt in elke kop een `button` en verplaatst de tekst van de kop
-daarheen. De `id` blijft op de kop staan, zodat de `aria-labelledby` van de `div`
-ook zonder JavaScript blijft kloppen.
-
-Die `button` wordt via `aria-controls` gekoppeld aan de `div` die op de kop
-volgt. Heeft die `div` nog geen `id`, dan genereert het script er een. Vandaar de
-willekeurige waarde hierboven. Geef je de `div` zelf een `id`, dan wordt die
-gebruikt.
-
-Daarnaast krijgt elke `button` een `aria-expanded`-attribuut, en wordt op de
-`body` de class `js-accordion-loaded` gezet. Pas met die class klapt de CSS
-onderdelen in. Werkt de JavaScript niet, dan gebeurt dit alles niet en staan alle
-onderdelen open.

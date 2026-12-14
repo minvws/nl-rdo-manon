@@ -133,16 +133,18 @@ zijn ontworpen om eenvoudig te integreren in je project.
 
 ### Automatische initialisatie
 
-Veel componenten, zoals accordeons en collapsible, worden automatisch
+Veel componenten, zoals formulierhulp en filters, worden automatisch
 geïnitialiseerd. Je hoeft alleen het bijbehorende JavaScript-bestand in je
 project op te nemen. De scripts vinden de componenten in je HTML en maken ze
 interactief.
 
-Bijvoorbeeld, om de accordion component te gebruiken, neem je het bestand
-`accordion.js` op, en het script zal automatisch elk `.accordion` element
-initialiseren en de toggle-buttons in de koppen van de onderdelen genereren.
-Er is dan geen extra JavaScript-code nodig om het component werkend te
-krijgen.
+Bijvoorbeeld, om de formulierhulp te gebruiken, neem je het bestand
+`form-help.js` op, en het script zal automatisch elke uitleg in een `form.help`
+initialiseren en de toggle-buttons genereren. Er is dan geen extra
+JavaScript-code nodig om het component werkend te krijgen.
+
+De [accordeon](/library/components/accordion) heeft geen JavaScript nodig: die
+is gebouwd op het native `<details>`-element.
 
 <h3 id="no-javascript">Werken zonder JavaScript</h3>
 
@@ -168,13 +170,13 @@ project.
 #### Componenten importeren
 
 Om een component te gebruiken, importeer je het bijbehorende JavaScript-bestand.
-Bijvoorbeeld, om de **accordion**- en **collapsible**-componenten te gebruiken,
+Bijvoorbeeld, om de **formulierhulp**- en **collapsible**-componenten te gebruiken,
 voeg je het volgende toe aan je hoofd JavaScript-bestand, door gebruik te maken
 van de standaard ES Module import syntax:
 
 ```javascript
 // Importeer de Manon-componenten die je nodig hebt
-import "@minvws/manon/js/accordion.js";
+import "@minvws/manon/js/form-help.js";
 import "@minvws/manon/js/collapsible.js";
 ```
 
