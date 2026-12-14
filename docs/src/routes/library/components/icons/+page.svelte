@@ -103,7 +103,7 @@
         <h4>HTML-voorbeeld</h4>
         <Code
           language="html"
-          code={`<a href={resolve("/")}><span class="icon icon-user" aria-hidden="true"></span>Inloggen</a>`}
+          code={`<a href="/"><span class="icon icon-user" aria-hidden="true"></span>Inloggen</a>`}
         />
 
         <h3><code>button</code></h3>
@@ -237,7 +237,7 @@
         <Code
           language="html"
           code={`
-<a href={resolve("/library/components/icons")}>
+<a href="/library/components/icons">
   <svg
     xmlns="http://www.w3.org/2000/svg"
     width="16"
