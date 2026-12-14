@@ -3,9 +3,9 @@
 </script>
 
 <script lang="ts">
-  import { base } from "$app/paths";
-  import Code from "$lib/Code.svelte";
-  import SideMenu from "$lib/SideMenu.svelte";
+  import { resolve } from "$app/paths";
+  import Code from "#lib/Code.svelte";
+  import SideMenu from "#lib/SideMenu.svelte";
 </script>
 
 <svelte:head>

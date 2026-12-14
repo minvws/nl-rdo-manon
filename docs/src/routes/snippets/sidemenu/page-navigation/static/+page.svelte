@@ -1,6 +1,6 @@
 <script lang="ts">
   import { page } from "$app/state";
-  import { sidemenuAction } from "$lib/sidemenuAction";
+  import { sidemenuAction } from "#lib/sidemenuAction.js";
 </script>
 
 <svelte:body use:sidemenuAction />
