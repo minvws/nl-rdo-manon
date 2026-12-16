@@ -89,6 +89,7 @@ main.sidemenu {
       position: sticky;
       top: 0;
       overflow: auto;
+      box-sizing: border-box;
       padding: theme.$sidemenu-ul-padding;
       max-height: theme.$sidemenu-main-max-height;
       display: theme.$sidemenu-sticky-display;
