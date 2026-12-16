@@ -1,5 +1,15 @@
 @use "../variables" as theme;
 
+@keyframes sidemenu-sticky-fit {
+  from {
+    max-height: 0;
+  }
+
+  to {
+    max-height: theme.$sidemenu-main-max-height;
+  }
+}
+
 body.sidemenu,
 .manon-root.sidemenu,
 main.sidemenu {
@@ -57,6 +67,7 @@ main.sidemenu {
     background-size: theme.$sidemenu-nav-background-size;
     background-position: theme.$sidemenu-nav-background-position;
     gap: theme.$sidemenu-nav-gap;
+    view-timeline: --sidemenu-nav block;
     position: absolute;
     z-index: 2;
     top: 0;
@@ -93,6 +104,15 @@ main.sidemenu {
       padding: theme.$sidemenu-ul-padding;
       max-height: theme.$sidemenu-main-max-height;
       display: theme.$sidemenu-sticky-display;
+
+      /* Shrinks the menu by the space above it, so it ends at the bottom of the viewport */
+      @if theme.$sidemenu-main-max-height {
+        $offset: theme.$sidemenu-nav-padding-top or 0px;
+
+        animation: sidemenu-sticky-fit linear both;
+        animation-timeline: --sidemenu-nav;
+        animation-range: entry $offset entry calc(100% + #{$offset});
+      }
       flex-direction: theme.$sidemenu-sticky-flex-direction;
       gap: theme.$sidemenu-nav-gap;
     }
