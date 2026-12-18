@@ -143,9 +143,6 @@ Bijvoorbeeld, om de formulierhulp te gebruiken, neem je het bestand
 initialiseren en de toggle-buttons genereren. Er is dan geen extra
 JavaScript-code nodig om het component werkend te krijgen.
 
-De [accordeon](/library/components/accordion) heeft geen JavaScript nodig: die
-is gebouwd op het native `<details>`-element.
-
 <h3 id="no-javascript">Werken zonder JavaScript</h3>
 
 De HTML die je zelf schrijft bevat alleen de structuur van een component.
