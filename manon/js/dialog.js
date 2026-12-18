@@ -4,22 +4,19 @@
  * Fallback for the invoker commands `command="show-modal"` and
  * `command="close"` on a `<button commandfor="…">` that controls a
  * `<dialog>`. Browsers that support invoker commands handle these buttons
- * themselves; there this module does nothing.
+ * themselves; there this module adds no listener.
  *
  * One click listener on the document handles all buttons, also buttons that
  * are added to the page later.
  */
 
-var isListening = false;
-
 initDialogs();
 
 export function initDialogs() {
-  if (isListening) {
+  if (supportsInvokerCommands()) {
     return;
   }
   document.addEventListener("click", onClick);
-  isListening = true;
 }
 
 /**
@@ -33,7 +30,7 @@ export function supportsInvokerCommands() {
  * @param {MouseEvent} event
  */
 function onClick(event) {
-  if (supportsInvokerCommands() || !(event.target instanceof Element)) {
+  if (!(event.target instanceof Element)) {
     return;
   }
 

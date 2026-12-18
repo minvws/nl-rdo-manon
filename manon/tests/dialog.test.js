@@ -28,6 +28,7 @@ beforeAll(() => {
 
 afterEach(() => {
   vi.clearAllMocks();
+  vi.restoreAllMocks();
   delete HTMLButtonElement.prototype.commandForElement;
 });
 
@@ -184,14 +185,14 @@ test("handles a button that is added to the page later", async () => {
   expect(HTMLDialogElement.prototype.showModal).toHaveBeenCalledOnce();
 });
 
-test("leaves the buttons to the browser when it supports invoker commands", async () => {
+test("adds no click listener when the browser supports invoker commands", () => {
   HTMLButtonElement.prototype.commandForElement = null;
-  const { container, user } = render(confirmMarkup);
+  const addEventListener = vi.spyOn(document, "addEventListener");
 
-  await user.click(getByRole(container, "button", { name: "Verwijderen" }));
+  initDialogs();
 
   expect(supportsInvokerCommands()).toBe(true);
-  expect(HTMLDialogElement.prototype.showModal).not.toHaveBeenCalled();
+  expect(addEventListener).not.toHaveBeenCalled();
 });
 
 test("adds the click listener only once", async () => {
