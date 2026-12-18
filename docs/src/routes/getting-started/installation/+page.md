@@ -139,9 +139,9 @@ project op te nemen. De scripts vinden de componenten in je HTML en maken ze
 interactief.
 
 Bijvoorbeeld, om de formulierhulp te gebruiken, neem je het bestand
-`form-help.js` op, en het script zal automatisch elke uitleg in een `form.help`
-initialiseren en de toggle-buttons genereren. Er is dan geen extra
-JavaScript-code nodig om het component werkend te krijgen.
+`form-help.js` op. Het script klapt dan automatisch elke uitleg in een
+`form.help` in en zet er een knop bij die de uitleg opent en sluit. Er is dan
+geen extra JavaScript-code nodig om het component werkend te krijgen.
 
 <h3 id="no-javascript">Werken zonder JavaScript</h3>
 
