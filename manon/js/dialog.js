@@ -7,7 +7,13 @@
  * themselves; there this module adds no listener.
  *
  * One click listener on the document handles all buttons, also buttons that
- * are added to the page later.
+ * are added to the page later. The browser ignores the same listener when it
+ * is added again, so calling initDialogs() twice is safe.
+ *
+ * Needed for Safari and iOS 26.0 and 26.1: .browserslistrc includes them, but
+ * invoker commands came in Safari 26.2. Remove this module in the first major
+ * release after .browserslistrc no longer includes them. Projects import it,
+ * so its removal is a breaking change.
  */
 
 initDialogs();
