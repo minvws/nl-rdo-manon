@@ -10,11 +10,6 @@ for (const endpoint of endpoints) {
     // are loaded.
     await page.goto(endpoint, { waitUntil: "networkidle" });
 
-    // If the endpoint is an accordion, wait for the accordion JS to load
-    if (endpoint.includes("accordion")) {
-      await page.locator("body.js-accordion-loaded").waitFor();
-    }
-
     await expect(page).toHaveScreenshot(`${sanitizedEndpoint}.png`, {
       fullPage: true,
       stylePath: "./tests/overrides.css",
