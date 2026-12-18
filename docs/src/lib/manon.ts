@@ -1,6 +1,7 @@
 export async function initManon() {
   return Promise.all([
     import("@minvws/manon/js/accordion.js"),
+    import("@minvws/manon/js/dialog.js"),
     import("@minvws/manon/js/expando-rows.js"),
     import("@minvws/manon/js/filters.js"),
     import("@minvws/manon/js/form-help.js"),

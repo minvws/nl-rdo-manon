@@ -261,6 +261,19 @@ and spacing sets */
   $description-list-item-data-font-weight: bold,
   $description-list-item-title-width: 33.3%,
 
+  // dialog
+  $dialog-gap: spacing.$spacing-100,
+  $dialog-padding-top: spacing.$spacing-150,
+  $dialog-padding-right: spacing.$spacing-150,
+  $dialog-padding-bottom: spacing.$spacing-150,
+  $dialog-padding-left: spacing.$spacing-150,
+  $dialog-background-color: color-scheme.$white,
+  $dialog-text-color: semantic.$color-text-default,
+  $dialog-border-width: 0,
+  $dialog-border-radius: border-radii.$border-radius-m,
+  $dialog-box-shadow: 0 shadow.$shadow-s shadow.$shadow-l 0 rgb(0 0 0 / 20%),
+  $dialog-header-gap: spacing.$spacing-100,
+
   // form combined field
   $form-combined-field-input-border-radius: #{border-radii.$border-radius-m} 0 0
     #{border-radii.$border-radius-m},

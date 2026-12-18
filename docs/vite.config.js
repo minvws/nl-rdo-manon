@@ -43,6 +43,10 @@ export default defineConfig({
         ) {
           return;
         }
+        // Autofocus inside a <dialog> sets the first focus when it opens
+        if (warning.code === "a11y_autofocus" && warning.filename?.includes("components/dialog/")) {
+          return;
+        }
         handler(warning);
       },
       preprocess: [

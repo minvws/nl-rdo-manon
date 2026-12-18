@@ -71,6 +71,7 @@
               <li>
                 <a href={resolve("/library/components/description-list")}>Description list</a>
               </li>
+              <li><a href={resolve("/library/components/dialog")}>Dialog</a></li>
               <li><a href={resolve("/library/components/filter")}>Filter</a></li>
               <li><a href={resolve("/library/components/forms")}>Forms</a></li>
             </ul>

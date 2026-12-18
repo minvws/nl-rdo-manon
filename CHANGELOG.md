@@ -10,6 +10,13 @@ Changes for releases up to and including v18.6.2 are documented in the
 
 ## [Unreleased]
 
+### Added
+
+- Dialog component, based on the native `<dialog>` element and opened with
+  invoker commands (`commandfor` and `command`). `dialog.js` adds a fallback
+  for browsers that do not support invoker commands
+  ([#1584](https://github.com/minvws/nl-rdo-manon/issues/1584)).
+
 ### Changed
 
 - **Breaking:** the `rijkshuisstijl-2008` theme variants
