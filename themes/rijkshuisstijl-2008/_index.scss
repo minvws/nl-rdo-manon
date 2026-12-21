@@ -264,6 +264,19 @@
   $description-list-item-data-breakpoint-2-width: calc(80% - 16rem),
   $description-list-item-flex-direction: column,
 
+  // Dialog
+  $dialog-gap: spacing.$spacing-100,
+  $dialog-padding-top: spacing.$spacing-150,
+  $dialog-padding-right: spacing.$spacing-150,
+  $dialog-padding-bottom: spacing.$spacing-150,
+  $dialog-padding-left: spacing.$spacing-150,
+  $dialog-background-color: color-scheme.$white,
+  $dialog-text-color: semantic.$color-text-default,
+  $dialog-border-width: 0,
+  $dialog-border-radius: 0,
+  $dialog-box-shadow: 0 4px 16px rgb(0 0 0 / 20%),
+  $dialog-header-gap: spacing.$spacing-100,
+
   // Emphasized
   $emphasized-font-size: body-text.$body-text-l,
 
