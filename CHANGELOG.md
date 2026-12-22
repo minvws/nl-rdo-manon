@@ -10,6 +10,8 @@ Changes for releases up to and including v18.6.2 are documented in the
 
 ## [Unreleased]
 
+## [20.0.0] - 2026-12-22
+
 ### Added
 
 - Dialog component, based on the native `<dialog>` element and opened with
