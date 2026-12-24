@@ -4,9 +4,9 @@
 
 <header>
   <div class="content-wrapper">
-    <a href="#main-content" class="button focus-only skip-to-content focussed"
-      >Ga direct naar inhoud</a
-    >
+    <a href="#main-content" class="button focus-only skip-to-content focussed">
+      Ga direct naar inhoud
+    </a>
 
     <nav
       data-open-label="Menu"
