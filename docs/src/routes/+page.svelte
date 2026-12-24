@@ -91,10 +91,10 @@
         <div>
           <h3>Handige helpers</h3>
           <p>
-            Voor bekende uitzonderingen bevat Manon <a href={resolve("/utility")}
-              >"utility-classes"</a
-            >. Deze classes kunnen gebruikt worden om een visuele uitzondering snel en efficient toe
-            te passen binnen het project waar nodig.
+            Voor bekende uitzonderingen bevat Manon <a href={resolve("/utility")}>
+              "utility-classes"
+            </a>. Deze classes kunnen gebruikt worden om een visuele uitzondering snel en efficient
+            toe te passen binnen het project waar nodig.
           </p>
         </div>
 

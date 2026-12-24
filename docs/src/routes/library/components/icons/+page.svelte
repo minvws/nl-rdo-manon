@@ -147,9 +147,9 @@
 
         <h3><code>svg</code></h3>
         <p>
-          Voorbeelden met een svg-icoon uit de <a href="https://tabler.io/icons" rel="external"
-            >tabler iconen set</a
-          >.
+          Voorbeelden met een svg-icoon uit de <a href="https://tabler.io/icons" rel="external">
+            tabler iconen set
+          </a>.
         </p>
 
         <p>Aandachtspunten:</p>
@@ -226,10 +226,11 @@
             stroke-linejoin="round"
             class="icon icon-tabler icons-tabler-outline icon-tabler-user"
             aria-hidden="true"
-            ><path stroke="none" d="M0 0h24v24H0z" fill="none" /><path
-              d="M8 7a4 4 0 1 0 8 0a4 4 0 0 0 -8 0"
-            /><path d="M6 21v-2a4 4 0 0 1 4 -4h4a4 4 0 0 1 4 4v2" /></svg
           >
+            <path stroke="none" d="M0 0h24v24H0z" fill="none" /><path
+              d="M8 7a4 4 0 1 0 8 0a4 4 0 0 0 -8 0"
+            /><path d="M6 21v-2a4 4 0 0 1 4 -4h4a4 4 0 0 1 4 4v2" />
+          </svg>
           Inloggen
         </a>
 
@@ -275,10 +276,11 @@
             stroke-linejoin="round"
             class="icon icon-tabler icons-tabler-outline icon-tabler-power"
             aria-hidden="true"
-            ><path stroke="none" d="M0 0h24v24H0z" fill="none" /><path
-              d="M7 6a7.75 7.75 0 1 0 10 0"
-            /><path d="M12 4l0 8" /></svg
           >
+            <path stroke="none" d="M0 0h24v24H0z" fill="none" /><path
+              d="M7 6a7.75 7.75 0 1 0 10 0"
+            /><path d="M12 4l0 8" />
+          </svg>
           Aan- of uitschakelen
         </button>
         <h4>HTML-voorbeeld</h4>
@@ -322,7 +324,8 @@
             stroke-linejoin="round"
             class="icon icon-tabler icons-tabler-outline icon-tabler-user"
             aria-hidden="true"
-            ><path stroke="none" d="M0 0h24v24H0z" fill="none" /><path
+          >
+            <path stroke="none" d="M0 0h24v24H0z" fill="none" /><path
               d="M8 7a4 4 0 1 0 8 0a4 4 0 0 0 -8 0"
             /><path d="M6 21v-2a4 4 0 0 1 4 -4h4a4 4 0 0 1 4 4v2" />
           </svg>
@@ -371,9 +374,9 @@
         </ul>
         <p>
           Elk thema zou ernaar moeten streven de iconen in deze set te implementeren. Iconen die in
-          een thema niet beschikbaar zijn, moeten door het thema als &#x25A1; (het unicode-character <code
-            >U+25A1</code
-          > <span lang="en">"missing glyph"</span>) aangeboden worden. Extra iconen kunnen als
+          een thema niet beschikbaar zijn, moeten door het thema als &#x25A1; (het unicode-character <code>
+            U+25A1
+          </code> <span lang="en">"missing glyph"</span>) aangeboden worden. Extra iconen kunnen als
           aparte module aangeboden worden.
         </p>
       </section>
@@ -385,9 +388,9 @@
         </p>
         <ul>
           <li>
-            Gebruik een losse <a href={resolve("/library/components/image/image-icon")}
-              >icoon-afbeelding</a
-            >.
+            Gebruik een losse <a href={resolve("/library/components/image/image-icon")}>
+              icoon-afbeelding
+            </a>.
           </li>
         </ul>
       </section>

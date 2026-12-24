@@ -26,8 +26,8 @@
     "@minvws/manon": "workspace:*"
   },
   "devDependencies": {
-    "glob": "^14.0.6",
-    "sass": "^1.107.1"
+    "glob": "^15.0.5",
+    "sass": "^1.109.0"
   },
   "repository": {
     "type": "git",
