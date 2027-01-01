@@ -27,7 +27,7 @@
   },
   "devDependencies": {
     "glob": "^15.0.5",
-    "sass": "^1.109.0"
+    "sass": "^2.3.0"
   },
   "repository": {
     "type": "git",
