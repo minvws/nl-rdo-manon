@@ -40,13 +40,13 @@ importers:
     devDependencies:
       '@sveltejs/adapter-static':
         specifier: ^4.0.1
-        version: 4.0.1(@sveltejs/kit@3.5.3(@sveltejs/vite-plugin-svelte@7.3.3(svelte@5.61.1(@typescript-eslint/types@8.57.2))(vite@8.4.4(@types/node@26.6.12)(sass@1.109.0)))(svelte@5.61.1(@typescript-eslint/types@8.57.2))(typescript@6.0.3)(vite@8.4.4(@types/node@26.6.12)(sass@1.109.0)))
+        version: 4.0.1(@sveltejs/kit@3.5.3(@sveltejs/vite-plugin-svelte@7.3.3(svelte@5.61.1(@typescript-eslint/types@8.57.2))(vite@8.4.4(@types/node@26.6.12)(sass@2.3.0)))(svelte@5.61.1(@typescript-eslint/types@8.57.2))(typescript@6.0.3)(vite@8.4.4(@types/node@26.6.12)(sass@2.3.0)))
       '@sveltejs/kit':
         specifier: ^3.5.3
-        version: 3.5.3(@sveltejs/vite-plugin-svelte@7.3.3(svelte@5.61.1(@typescript-eslint/types@8.57.2))(vite@8.4.4(@types/node@26.6.12)(sass@1.109.0)))(svelte@5.61.1(@typescript-eslint/types@8.57.2))(typescript@6.0.3)(vite@8.4.4(@types/node@26.6.12)(sass@1.109.0))
+        version: 3.5.3(@sveltejs/vite-plugin-svelte@7.3.3(svelte@5.61.1(@typescript-eslint/types@8.57.2))(vite@8.4.4(@types/node@26.6.12)(sass@2.3.0)))(svelte@5.61.1(@typescript-eslint/types@8.57.2))(typescript@6.0.3)(vite@8.4.4(@types/node@26.6.12)(sass@2.3.0))
       '@sveltejs/vite-plugin-svelte':
         specifier: ^7.3.3
-        version: 7.3.3(svelte@5.61.1(@typescript-eslint/types@8.57.2))(vite@8.4.4(@types/node@26.6.12)(sass@1.109.0))
+        version: 7.3.3(svelte@5.61.1(@typescript-eslint/types@8.57.2))(vite@8.4.4(@types/node@26.6.12)(sass@2.3.0))
       mdsvex:
         specifier: ^0.12.8
         version: 0.12.8(svelte@5.61.1(@typescript-eslint/types@8.57.2))
@@ -57,8 +57,8 @@ importers:
         specifier: ^4.2.0
         version: 4.2.0(prettier@3.10.3)(svelte@5.61.1(@typescript-eslint/types@8.57.2))
       sass:
-        specifier: ^1.109.0
-        version: 1.109.0
+        specifier: ^2.3.0
+        version: 2.3.0
       svelte:
         specifier: ^5.61.1
         version: 5.61.1(@typescript-eslint/types@8.57.2)
@@ -76,7 +76,7 @@ importers:
         version: 5.2.0
       vite:
         specifier: ^8.4.4
-        version: 8.4.4(@types/node@26.6.12)(sass@1.109.0)
+        version: 8.4.4(@types/node@26.6.12)(sass@2.3.0)
 
   examples/sass-cli:
     dependencies:
@@ -88,8 +88,8 @@ importers:
         version: link:../../themes
     devDependencies:
       sass:
-        specifier: ^1.109.0
-        version: 1.109.0
+        specifier: ^2.3.0
+        version: 2.3.0
 
   examples/vite:
     dependencies:
@@ -101,11 +101,11 @@ importers:
         version: link:../../themes
     devDependencies:
       sass:
-        specifier: ^1.109.0
-        version: 1.109.0
+        specifier: ^2.3.0
+        version: 2.3.0
       vite:
         specifier: ^8.4.4
-        version: 8.4.4(@types/node@26.6.12)(sass@1.109.0)
+        version: 8.4.4(@types/node@26.6.12)(sass@2.3.0)
 
   manon:
     devDependencies:
@@ -134,11 +134,11 @@ importers:
         specifier: ^3.10.3
         version: 3.10.3
       sass:
-        specifier: ^1.109.0
-        version: 1.109.0
+        specifier: ^2.3.0
+        version: 2.3.0
       sass-true:
         specifier: ^10.1.0
-        version: 10.1.0(sass@1.109.0)
+        version: 10.1.0(sass@2.3.0)
       stylelint:
         specifier: ^18.2.0
         version: 18.2.0
@@ -150,7 +150,7 @@ importers:
         version: 8.1.2(stylelint@18.2.0)
       vitest:
         specifier: ^5.1.2
-        version: 5.1.2(@types/node@26.6.12)(@vitest/coverage-v8@5.1.2)(jsdom@31.3.0)(vite@8.4.4(@types/node@26.6.12)(sass@1.109.0))
+        version: 5.1.2(@types/node@26.6.12)(@vitest/coverage-v8@5.1.2)(jsdom@31.3.0)(vite@8.4.4(@types/node@26.6.12)(sass@2.3.0))
 
   themes:
     dependencies:
@@ -162,8 +162,8 @@ importers:
         specifier: ^15.0.5
         version: 15.0.5
       sass:
-        specifier: ^1.109.0
-        version: 1.109.0
+        specifier: ^2.3.0
+        version: 2.3.0
 
   visreg/playwright:
     devDependencies:
@@ -1288,8 +1288,8 @@ packages:
       sass-embedded:
         optional: true
 
-  sass@1.109.0:
-    resolution: {integrity: sha512-tjCm9Z8mutJQqosjpjrupwdUNo47XyH7l4oqvURS/Gyz1WlBeEV+Jo0ZOyhlIZrmFi+2Zz196Sa/bkX8l1lPRw==}
+  sass@2.3.0:
+    resolution: {integrity: sha512-IGnEzj6u5vQjN/ns19Dafwesz8MuO3t4wXB4GkGKSP033LvGbO6k4ttG+0NUZnLsQCsvd6/S4+1pWL8sZguTtA==}
     engines: {node: '>=20.19.0'}
     hasBin: true
 
@@ -1873,16 +1873,16 @@ snapshots:
     dependencies:
       acorn: 8.18.0
 
-  '@sveltejs/adapter-static@4.0.1(@sveltejs/kit@3.5.3(@sveltejs/vite-plugin-svelte@7.3.3(svelte@5.61.1(@typescript-eslint/types@8.57.2))(vite@8.4.4(@types/node@26.6.12)(sass@1.109.0)))(svelte@5.61.1(@typescript-eslint/types@8.57.2))(typescript@6.0.3)(vite@8.4.4(@types/node@26.6.12)(sass@1.109.0)))':
+  '@sveltejs/adapter-static@4.0.1(@sveltejs/kit@3.5.3(@sveltejs/vite-plugin-svelte@7.3.3(svelte@5.61.1(@typescript-eslint/types@8.57.2))(vite@8.4.4(@types/node@26.6.12)(sass@2.3.0)))(svelte@5.61.1(@typescript-eslint/types@8.57.2))(typescript@6.0.3)(vite@8.4.4(@types/node@26.6.12)(sass@2.3.0)))':
     dependencies:
-      '@sveltejs/kit': 3.5.3(@sveltejs/vite-plugin-svelte@7.3.3(svelte@5.61.1(@typescript-eslint/types@8.57.2))(vite@8.4.4(@types/node@26.6.12)(sass@1.109.0)))(svelte@5.61.1(@typescript-eslint/types@8.57.2))(typescript@6.0.3)(vite@8.4.4(@types/node@26.6.12)(sass@1.109.0))
+      '@sveltejs/kit': 3.5.3(@sveltejs/vite-plugin-svelte@7.3.3(svelte@5.61.1(@typescript-eslint/types@8.57.2))(vite@8.4.4(@types/node@26.6.12)(sass@2.3.0)))(svelte@5.61.1(@typescript-eslint/types@8.57.2))(typescript@6.0.3)(vite@8.4.4(@types/node@26.6.12)(sass@2.3.0))
 
-  '@sveltejs/kit@3.5.3(@sveltejs/vite-plugin-svelte@7.3.3(svelte@5.61.1(@typescript-eslint/types@8.57.2))(vite@8.4.4(@types/node@26.6.12)(sass@1.109.0)))(svelte@5.61.1(@typescript-eslint/types@8.57.2))(typescript@6.0.3)(vite@8.4.4(@types/node@26.6.12)(sass@1.109.0))':
+  '@sveltejs/kit@3.5.3(@sveltejs/vite-plugin-svelte@7.3.3(svelte@5.61.1(@typescript-eslint/types@8.57.2))(vite@8.4.4(@types/node@26.6.12)(sass@2.3.0)))(svelte@5.61.1(@typescript-eslint/types@8.57.2))(typescript@6.0.3)(vite@8.4.4(@types/node@26.6.12)(sass@2.3.0))':
     dependencies:
       '@jridgewell/trace-mapping': 0.3.31
       '@rolldown/pluginutils': 1.0.1
       '@standard-schema/spec': 1.1.0
-      '@sveltejs/vite-plugin-svelte': 7.3.3(svelte@5.61.1(@typescript-eslint/types@8.57.2))(vite@8.4.4(@types/node@26.6.12)(sass@1.109.0))
+      '@sveltejs/vite-plugin-svelte': 7.3.3(svelte@5.61.1(@typescript-eslint/types@8.57.2))(vite@8.4.4(@types/node@26.6.12)(sass@2.3.0))
       cookie: 2.0.2
       devalue: 6.0.4
       esm-env: 1.2.2
@@ -1890,18 +1890,18 @@ snapshots:
       mrmime: 2.0.1
       sirv: 3.0.2
       svelte: 5.61.1(@typescript-eslint/types@8.57.2)
-      vite: 8.4.4(@types/node@26.6.12)(sass@1.109.0)
+      vite: 8.4.4(@types/node@26.6.12)(sass@2.3.0)
     optionalDependencies:
       typescript: 6.0.3
 
   '@sveltejs/load-config@0.2.4': {}
 
-  '@sveltejs/vite-plugin-svelte@7.3.3(svelte@5.61.1(@typescript-eslint/types@8.57.2))(vite@8.4.4(@types/node@26.6.12)(sass@1.109.0))':
+  '@sveltejs/vite-plugin-svelte@7.3.3(svelte@5.61.1(@typescript-eslint/types@8.57.2))(vite@8.4.4(@types/node@26.6.12)(sass@2.3.0))':
     dependencies:
       obug: 3.0.0
       svelte: 5.61.1(@typescript-eslint/types@8.57.2)
-      vite: 8.4.4(@types/node@26.6.12)(sass@1.109.0)
-      vitefu: 1.1.3(vite@8.4.4(@types/node@26.6.12)(sass@1.109.0))
+      vite: 8.4.4(@types/node@26.6.12)(sass@2.3.0)
+      vitefu: 1.1.3(vite@8.4.4(@types/node@26.6.12)(sass@2.3.0))
 
   '@testing-library/dom@10.4.2':
     dependencies:
@@ -1924,7 +1924,7 @@ snapshots:
       picocolors: 1.1.1
       redent: 3.0.0
     optionalDependencies:
-      vitest: 5.1.2(@types/node@26.6.12)(@vitest/coverage-v8@5.1.2)(jsdom@31.3.0)(vite@8.4.4(@types/node@26.6.12)(sass@1.109.0))
+      vitest: 5.1.2(@types/node@26.6.12)(@vitest/coverage-v8@5.1.2)(jsdom@31.3.0)(vite@8.4.4(@types/node@26.6.12)(sass@2.3.0))
 
   '@testing-library/user-event@14.6.15(@testing-library/dom@10.4.2)':
     dependencies:
@@ -1968,7 +1968,7 @@ snapshots:
       obug: 3.0.0
       std-env: 4.3.0
       tinyrainbow: 3.2.0
-      vitest: 5.1.2(@types/node@26.6.12)(@vitest/coverage-v8@5.1.2)(jsdom@31.3.0)(vite@8.4.4(@types/node@26.6.12)(sass@1.109.0))
+      vitest: 5.1.2(@types/node@26.6.12)(@vitest/coverage-v8@5.1.2)(jsdom@31.3.0)(vite@8.4.4(@types/node@26.6.12)(sass@2.3.0))
 
   '@vitest/istanbul-lib-coverage@2.1.2': {}
 
@@ -1976,14 +1976,14 @@ snapshots:
     dependencies:
       '@vitest/istanbul-lib-coverage': 2.1.2
 
-  '@vitest/mocker@5.1.2(vite@8.4.4(@types/node@26.6.12)(sass@1.109.0))':
+  '@vitest/mocker@5.1.2(vite@8.4.4(@types/node@26.6.12)(sass@2.3.0))':
     dependencies:
       '@jridgewell/trace-mapping': 0.3.31
       '@vitest/spy': 5.1.2
       estree-walker: 3.0.3
       magic-string: 1.5.0
     optionalDependencies:
-      vite: 8.4.4(@types/node@26.6.12)(sass@1.109.0)
+      vite: 8.4.4(@types/node@26.6.12)(sass@2.3.0)
 
   '@vitest/spy@5.1.2': {}
 
@@ -2108,7 +2108,7 @@ snapshots:
   css-tree@3.2.1:
     dependencies:
       mdn-data: 2.27.1
-      source-map-js: 1.2.2
+      source-map-js: 1.3.0
 
   css.escape@1.5.1: {}
 
@@ -2550,16 +2550,16 @@ snapshots:
 
   safe-buffer@5.2.1: {}
 
-  sass-true@10.1.0(sass@1.109.0):
+  sass-true@10.1.0(sass@2.3.0):
     dependencies:
       '@prettier/sync': 0.6.1(prettier@3.10.3)
       jest-diff: 30.2.0
       postcss: 8.5.24
       prettier: 3.10.3
     optionalDependencies:
-      sass: 1.109.0
+      sass: 2.3.0
 
-  sass@1.109.0:
+  sass@2.3.0:
     dependencies:
       chokidar: 5.0.0
       immutable: 5.1.9
@@ -2805,7 +2805,7 @@ snapshots:
       '@types/unist': 2.0.11
       unist-util-stringify-position: 2.0.3
 
-  vite@8.4.4(@types/node@26.6.12)(sass@1.109.0):
+  vite@8.4.4(@types/node@26.6.12)(sass@2.3.0):
     dependencies:
       lightningcss: 1.33.0
       picomatch: 4.0.7
@@ -2816,16 +2816,16 @@ snapshots:
       '@types/node': 26.6.12
       fsevents: 2.3.3
       napi-windows-process-start-time: 0.1.0
-      sass: 1.109.0
+      sass: 2.3.0
 
-  vitefu@1.1.3(vite@8.4.4(@types/node@26.6.12)(sass@1.109.0)):
+  vitefu@1.1.3(vite@8.4.4(@types/node@26.6.12)(sass@2.3.0)):
     optionalDependencies:
-      vite: 8.4.4(@types/node@26.6.12)(sass@1.109.0)
+      vite: 8.4.4(@types/node@26.6.12)(sass@2.3.0)
 
-  vitest@5.1.2(@types/node@26.6.12)(@vitest/coverage-v8@5.1.2)(jsdom@31.3.0)(vite@8.4.4(@types/node@26.6.12)(sass@1.109.0)):
+  vitest@5.1.2(@types/node@26.6.12)(@vitest/coverage-v8@5.1.2)(jsdom@31.3.0)(vite@8.4.4(@types/node@26.6.12)(sass@2.3.0)):
     dependencies:
       '@types/chai': 5.2.3
-      '@vitest/mocker': 5.1.2(vite@8.4.4(@types/node@26.6.12)(sass@1.109.0))
+      '@vitest/mocker': 5.1.2(vite@8.4.4(@types/node@26.6.12)(sass@2.3.0))
       chai: 6.3.0
       es-module-lexer: 2.3.2
       expect-type: 1.4.0
@@ -2836,7 +2836,7 @@ snapshots:
       tinybench: 6.2.5
       tinyexec: 1.3.1
       tinyglobby: 0.2.17
-      vite: 8.4.4(@types/node@26.6.12)(sass@1.109.0)
+      vite: 8.4.4(@types/node@26.6.12)(sass@2.3.0)
       why-is-node-running: 3.2.1
     optionalDependencies:
       '@types/node': 26.6.12
